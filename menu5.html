@@ -1,0 +1,94 @@
+<html>
+<head>
+    <title>Indonesian Cuisine</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <img src="header.png" class="header">
+</header>
+
+<nav>
+    <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="menu1.html">Menu 1</a></li>
+        <li><a href="menu2.html">Menu 2</a></li>
+        <li><a href="menu3.html">Menu 3</a></li>
+        <li><a href="menu4.html">Menu 4</a></li>
+        <li><a href="menu5.html">Menu 5</a></li>
+        <li><a href="register.html">Register</a></li>
+    </ul>
+</nav>
+
+<section>
+
+    <h1>Dessert</h1>
+
+    <div class="content">
+
+        <div class="item">
+            <img src="https://tse2.mm.bing.net/th/id/OIP.VfY_W2IKNS7TpPfTt8hdcAHaE8?pid=Api&P=0&h=180" alt="Gulung Dadar">
+            <p>Gulung Dadar</p>
+            <p class="desc">Soft pandan crepes filled with sweet coconut and palm sugar.</p>
+            <p class="price">Rp 15.000</p>
+            <button class="buy-btn" onclick="buyItem('Gulung Dadar', 15000)">Buy</button>
+        </div>
+
+        <div class="item">
+            <img src="https://img.magnific.com/premium-photo/klepon-indonesian-traditional-snack-made-from-glutinous-rice-flour-formed-into-small-balls_583400-6185.jpg?w=2000" alt="Klepon">
+            <p>Klepon</p>
+            <p class="desc">Sweet rice cake balls filled with melted palm sugar and coconut.</p>
+            <p class="price">Rp 20.000</p>
+            <button class="buy-btn" onclick="buyItem('Klepon', 20000)">Buy</button>
+        </div>
+
+        <div class="item">
+            <img src="https://tse2.mm.bing.net/th/id/OIP.SqxODheNIGLjZITQoGCBIQHaKf?pid=Api&P=0&h=180" alt="Pudding">
+            <p>Pudding</p>
+            <p class="desc">Creamy soft pudding with a smooth texture and sweet flavor.</p>
+            <p class="price">Rp 20.000</p>
+            <button class="buy-btn" onclick="buyItem('Pudding', 20000)">Buy</button>
+        </div>
+
+        <div class="item">
+            <img src="https://tse2.mm.bing.net/th/id/OIP.mM4OpCF23_1OQgRbAuO10wHaHa?pid=Api&P=0&h=180" alt="Cake">
+            <p>Cake</p>
+            <p class="desc">Moist delicious cake topped with sweet creamy frosting.</p>
+            <p class="price">Rp 25.000</p>
+            <button class="buy-btn" onclick="buyItem('Cake', 25000)">Buy</button>
+        </div>
+
+        <div class="item">
+            <img src="https://cdn.loveandlemons.com/wp-content/uploads/2023/06/homemade-ice-cream-1080x1080.jpg" alt="Es Krim">
+            <p>Es Krim</p>
+            <p class="desc">Refreshing creamy ice cream with rich sweetness in every scoop.</p>
+            <p class="price">Rp 35.000</p>
+            <button class="buy-btn" onclick="buyItem('Es Krim', 35000)">Buy</button>
+        </div>
+
+        <div class="item">
+            <img src="https://tse3.mm.bing.net/th/id/OIP.Ub-bTB2mFm1UvoJXPmIZ0wHaEL?pid=Api&P=0&h=180" alt="Donat">
+            <p>Donat</p>
+            <p class="desc">Soft fluffy donuts topped with sweet glaze and tasty sprinkles.</p>
+            <p class="price">Rp 18.000</p>
+            <button class="buy-btn" onclick="buyItem('Donat', 18000)">Buy</button>
+        </div>
+
+    </div>
+</section>
+<script>
+function buyItem(itemName, price) {
+    alert(" You selected: " + itemName + "\n Price: Rp " + price + "\n\nAdded to cart!");
+}
+</script>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 Indonesian Cuisine</p>
+</footer>
+
+</body>
+</html>
+</html>

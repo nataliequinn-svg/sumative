@@ -1,0 +1,77 @@
+<html>
+<head>
+    <title>Indonesian Cuisine</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <img src="header.png" class="header">
+</header>
+
+<nav>
+    <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="menu1.html">Menu 1</a></li>
+        <li><a href="menu2.html">Menu 2</a></li>
+        <li><a href="menu3.html">Menu 3</a></li>
+        <li><a href="menu4.html">Menu 4</a></li>
+        <li><a href="menu5.html">Menu 5</a></li>
+        <li><a href="Register.html">Register</a></li>
+    </ul>
+</nav>
+
+<section>
+    <h2>Selamat Datang di Indonesian Cuisine</h2>
+    <br>
+    <h1>Customer Favorites</h1>
+
+    <div class="content">
+
+        <div class="item">
+            <img src="https://manualdecocina.com/wp-content/uploads/2024/04/Nasi-Goreng-receta.jpg" alt="Nasi Goreng">
+            <p>Nasi Goreng</p>
+            <p class="desc">Smoky fried rice blended with authentic Indonesian spices and topped with savory goodness.</p>
+            <p class="price">Rp 35.000</p>
+            <button class="buy-btn" onclick="buyItem('Nasi Goreng', 35000)">Buy</button>
+        </div>
+
+        <div class="item">
+            <img src="https://tse2.mm.bing.net/th/id/OIP.9T2rPsnpKVY6bQqLKeCL4QHaEK?pid=Api&P=0&h=180" alt="Nasi Uduk">
+            <p>Nasi Uduk</p>
+            <p class="desc">Fragrant coconut rice served with flavorful traditional side dishes and crispy toppings.</p>
+            <p class="price">Rp 25.000</p>
+            <button class="buy-btn" onclick="buyItem('Nasi Uduk', 25000)">Buy</button>
+        </div>
+
+        <div class="item">
+            <img src="https://tse4.mm.bing.net/th/id/OIP.4f5Mh3XikMLgmE6bXLZafgHaE8?pid=Api&P=0&h=180" alt="Teh Manis">
+            <p>Teh Manis</p>
+            <p class="desc">A refreshing glass of sweet Indonesian tea perfect for relaxing and cooling your day.</p>
+            <p class="price">Rp 15.000</p>
+            <button class="buy-btn" onclick="buyItem('Teh Manis', 15000)">Buy</button>
+        </div>
+
+        <div class="item">
+            <img src="https://tse4.mm.bing.net/th/id/OIP.C6QDK8A88Hin2PLyeTGjvgHaHa?pid=Api&P=0&h=180" alt="Ikan Bakar">
+            <p>Ikan Bakar</p>
+            <p class="desc">Fresh grilled fish glazed with rich Indonesian spices and a delicious smoky flavor.</p>
+            <p class="price">Rp 40.000</p>
+            <button class="buy-btn" onclick="buyItem('Ikan Bakar', 40000)">Buy</button>
+        </div>
+
+    </div>
+</section>
+
+<script>
+function buyItem(itemName, price) {
+    alert("You selected: " + itemName + "\nPrice: Rp " + price + "\n\nAdded to cart!");
+}
+</script>
+
+<footer>
+    <p>© 2026 Indonesian Cuisine</p>
+</footer>
+
+</body>
+</html>

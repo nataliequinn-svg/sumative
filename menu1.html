@@ -1,0 +1,91 @@
+<html>
+<head>
+    <title>Indonesian Cuisine</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <img src="header.png" class="header">
+</header>
+
+<nav>
+    <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="menu1.html">Menu 1</a></li>
+        <li><a href="menu2.html">Menu 2</a></li>
+        <li><a href="menu3.html">Menu 3</a></li>
+        <li><a href="menu4.html">Menu 4</a></li>
+        <li><a href="menu5.html">Menu 5</a></li>
+        <li><a href="register.html">Register</a></li>
+    </ul>
+</nav>
+
+<section>
+
+    <h1>Nasi</h1>
+
+    <div class="content">
+
+        <div class="item">
+            <img src="https://manualdecocina.com/wp-content/uploads/2024/04/Nasi-Goreng-receta.jpg" alt="Nasi Goreng">
+            <p>Nasi Goreng</p>
+            <p class="desc">Smoky fried rice blended with authentic Indonesian spices and savory toppings.</p>
+            <p class="price">Rp 35.000</p>
+            <button class="buy-btn" onclick="buyItem('Nasi Goreng', 35000)">Buy</button>
+        </div>
+
+        <div class="item">
+            <img src="https://tse2.mm.bing.net/th/id/OIP.9T2rPsnpKVY6bQqLKeCL4QHaEK?pid=Api&P=0&h=180" alt="Nasi Uduk">
+            <p>Nasi Uduk</p>
+            <p class="desc">Fragrant coconut rice served with delicious traditional side dishes.</p>
+            <p class="price">Rp 25.000</p>
+            <button class="buy-btn" onclick="buyItem('Nasi Uduk', 25000)">Buy</button>
+        </div>
+
+        <div class="item">
+            <img src="https://imgx.sonora.id/crop/0x0:0x0/x/photo/2023/03/23/61973d5654462jpg-20230323123721.jpg" alt="Nasi Liwet">
+            <p>Nasi Liwet</p>
+            <p class="desc">Savory rice cooked with rich herbs, spices, and creamy coconut milk.</p>
+            <p class="price">Rp 20.000</p>
+            <button class="buy-btn" onclick="buyItem('Nasi Liwet', 20000)">Buy</button>
+        </div>
+
+        <div class="item">
+            <img src="https://tse3.mm.bing.net/th/id/OIP.JzJRvArPc67JWtBY1NDPYgHaHa?pid=Api&P=0&h=180" alt="Nasi Padang">
+            <p>Nasi Padang</p>
+            <p class="desc">Classic Indonesian rice dish served with flavorful spicy Padang cuisine.</p>
+            <p class="price">Rp 25.000</p>
+            <button class="buy-btn" onclick="buyItem('Nasi Padang', 25000)">Buy</button>
+        </div>
+
+        <div class="item">
+            <img src="https://tse2.mm.bing.net/th/id/OIP.PpKDyFOgZPyDjHilIX2M6QHaHQ?pid=Api&P=0&h=180" alt="Nasi Campur">
+            <p>Nasi Campur</p>
+            <p class="desc">Mixed rice topped with a colorful variety of authentic Indonesian dishes.</p>
+            <p class="price">Rp 35.000</p>
+            <button class="buy-btn" onclick="buyItem('Nasi Campur', 35000)">Buy</button>
+        </div>
+		<div class="item">
+    <img src="https://tse1.mm.bing.net/th/id/OIP.pO6Jp2v0la9DnrHFx-adhQHaHa?pid=Api&P=0&h=180" alt="Nasi Bakar">
+    <p>Nasi Bakar</p>
+    <p class="desc">Grilled rice wrapped in banana leaves with rich Indonesian spices and aroma.</p>
+    <p class="price">Rp 28.000</p>
+    <button class="buy-btn" onclick="buyItem('Nasi Bakar', 28000)">Buy</button>
+</div>
+
+    </div>
+</section>
+
+<script>
+function buyItem(itemName, price) {
+    alert(" You selected: " + itemName + "\n Price: Rp " + price + "\n\nAdded to cart!");
+}
+</script>
+
+<footer>
+    <p>© 2026 Indonesian Cuisine</p>
+</footer>
+
+</body>
+</html>

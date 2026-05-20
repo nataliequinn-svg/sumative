@@ -1,0 +1,94 @@
+<html>
+<head>
+    <title>Indonesian Cuisine</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <img src="header.png" class="header">
+</header>
+
+<nav>
+    <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="menu1.html">Menu 1</a></li>
+        <li><a href="menu2.html">Menu 2</a></li>
+        <li><a href="menu3.html">Menu 3</a></li>
+        <li><a href="menu4.html">Menu 4</a></li>
+        <li><a href="menu5.html">Menu 5</a></li>
+        <li><a href="register.html">Register</a></li>
+    </ul>
+</nav>
+
+<section>
+
+    <h1>Snacks Menu</h1>
+
+    <div class="content">
+
+        <div class="item">
+            <img src="https://tse1.mm.bing.net/th/id/OIP.H9tFpNYgkPDgYOGkHKgINAHaE7?pid=Api&P=0&h=180" alt="Tahu Goreng">
+            <p>Tahu Goreng</p>
+            <p class="desc">Crispy fried tofu served warm with delicious savory seasoning.</p>
+            <p class="price">Rp 15.000</p>
+            <button class="buy-btn" onclick="buyItem('Tahu Goreng', 15000)">Buy</button>
+        </div>
+
+        <div class="item">
+            <img src="https://tse2.mm.bing.net/th/id/OIP.OJrhLLqzy6aNH3TKm0cVygHaEK?pid=Api&P=0&h=180" alt="Tempe Goreng">
+            <p>Tempe Goreng</p>
+            <p class="desc">Golden fried tempeh with a crunchy texture and rich flavor.</p>
+            <p class="price">Rp 15.000</p>
+            <button class="buy-btn" onclick="buyItem('Tempe Goreng', 15000)">Buy</button>
+        </div>
+
+        <div class="item">
+            <img src="https://cdn.idntimes.com/content-images/post/20180820/bca917f783d1c580c73d35d553b8bca5.jpg" alt="Sate Ayam">
+            <p>Sate Ayam</p>
+            <p class="desc">Juicy grilled chicken skewers coated with flavorful peanut sauce.</p>
+            <p class="price">Rp 20.000</p>
+            <button class="buy-btn" onclick="buyItem('Sate Ayam', 20000)">Buy</button>
+        </div>
+
+        <div class="item">
+            <img src="https://tse1.mm.bing.net/th/id/OIP.hm9j4tq7KQveY6FiNa4gtAHaIF?pid=Api&P=0&h=180" alt="Pisang Goreng">
+            <p>Pisang Goreng</p>
+            <p class="desc">Sweet crispy fried banana snack with a soft delicious filling.</p>
+            <p class="price">Rp 25.000</p>
+            <button class="buy-btn" onclick="buyItem('Pisang Goreng', 25000)">Buy</button>
+        </div>
+
+        <div class="item">
+            <img src="https://tse1.mm.bing.net/th/id/OIP.j5lHrXZlnNuVHVvB2D7JewHaEK?pid=Api&P=0&h=180" alt="Batagor">
+            <p>Batagor</p>
+            <p class="desc">Fried fish dumplings served with rich and savory peanut sauce.</p>
+            <p class="price">Rp 35.000</p>
+            <button class="buy-btn" onclick="buyItem('Batagor', 35000)">Buy</button>
+        </div>
+
+        <div class="item">
+            <img src="https://www.sasa.co.id/medias/page_medias/resep_cireng_isi_ala_sasa.jpg" alt="Cireng">
+            <p>Cireng</p>
+            <p class="desc">Crispy fried tapioca snack with a chewy texture and savory flavor.</p>
+            <p class="price">Rp 18.000</p>
+            <button class="buy-btn" onclick="buyItem('Cireng', 18000)">Buy</button>
+        </div>
+
+    </div>
+</section>
+<script>
+function buyItem(itemName, price) {
+    alert(" You selected: " + itemName + "\n Price: Rp " + price + "\n\nAdded to cart!");
+}
+</script>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 Indonesian Cuisine</p>
+</footer>
+
+</body>
+</html>
+</html>

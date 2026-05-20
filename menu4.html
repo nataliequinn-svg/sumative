@@ -1,0 +1,94 @@
+<html>
+<head>
+    <title>Indonesian Cuisine</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <img src="header.png" class="header">
+</header>
+
+<nav>
+    <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="menu1.html">Menu 1</a></li>
+        <li><a href="menu2.html">Menu 2</a></li>
+        <li><a href="menu3.html">Menu 3</a></li>
+        <li><a href="menu4.html">Menu 4</a></li>
+        <li><a href="menu5.html">Menu 5</a></li>
+        <li><a href="register.html">Register</a></li>
+    </ul>
+</nav>
+
+<section>
+
+    <h1>Seafood</h1>
+
+    <div class="content">
+
+        <div class="item">
+            <img src="https://tse4.mm.bing.net/th/id/OIP.C6QDK8A88Hin2PLyeTGjvgHaHa?pid=Api&P=0&h=180" alt="Ikan Bakar">
+            <p>Ikan Bakar</p>
+            <p class="desc">Fresh grilled fish glazed with rich Indonesian spices and smoky flavor.</p>
+            <p class="price">Rp 40.000</p>
+            <button class="buy-btn" onclick="buyItem('Ikan Bakar', 40000)">Buy</button>
+        </div>
+
+        <div class="item">
+            <img src="https://tse2.mm.bing.net/th/id/OIP.dzB5djJi7-eIMN2GsuNmGAHaFi?pid=Api&P=0&h=180" alt="Udang Goreng">
+            <p>Udang Goreng</p>
+            <p class="desc">Crispy fried shrimp seasoned with savory Indonesian spices.</p>
+            <p class="price">Rp 15.000</p>
+            <button class="buy-btn" onclick="buyItem('Udang Goreng', 15000)">Buy</button>
+        </div>
+
+        <div class="item">
+            <img src="https://tse3.mm.bing.net/th/id/OIP.zwPQ0CUkvAghiu6PG2uwdQHaEK?pid=Api&P=0&h=180" alt="Kepiting">
+            <p>Kepiting</p>
+            <p class="desc">Delicious crab dish served with flavorful sweet and spicy sauce.</p>
+            <p class="price">Rp 20.000</p>
+            <button class="buy-btn" onclick="buyItem('Kepiting', 20000)">Buy</button>
+        </div>
+
+        <div class="item">
+            <img src="https://tse3.mm.bing.net/th/id/OIP.mdGhbHetU8vOQFLcrhGJbQHaFP?pid=Api&P=0&h=180" alt="Cumi">
+            <p>Cumi</p>
+            <p class="desc">Tender squid cooked with rich seasoning and authentic seafood flavor.</p>
+            <p class="price">Rp 25.000</p>
+            <button class="buy-btn" onclick="buyItem('Cumi', 25000)">Buy</button>
+        </div>
+
+        <div class="item">
+            <img src="https://tse2.mm.bing.net/th/id/OIP.V90-UvU_TBg-TI3p0JpxmwAAAA?pid=Api&P=0&h=180" alt="Sup Ikan">
+            <p>Sup Ikan</p>
+            <p class="desc">Warm fish soup filled with savory broth and fresh seafood taste.</p>
+            <p class="price">Rp 35.000</p>
+            <button class="buy-btn" onclick="buyItem('Sup Ikan', 35000)">Buy</button>
+        </div>
+
+        <div class="item">
+            <img src="https://tse2.mm.bing.net/th/id/OIP.J0eMr9F4ktLrJhJgxCv2DwHaHa?pid=Api&P=0&h=180" alt="Kerang">
+            <p>Kerang</p>
+            <p class="desc">Fresh shellfish cooked with delicious spices and rich savory flavor.</p>
+            <p class="price">Rp 30.000</p>
+            <button class="buy-btn" onclick="buyItem('Kerang', 30000)">Buy</button>
+        </div>
+
+    </div>
+</section>
+<script>
+function buyItem(itemName, price) {
+    alert(" You selected: " + itemName + "\n Price: Rp " + price + "\n\nAdded to cart!");
+}
+</script>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 Indonesian Cuisine</p>
+</footer>
+
+</body>
+</html>
+</html>
